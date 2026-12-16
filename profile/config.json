@@ -1,0 +1,99 @@
+{
+  "username": "mostafahakem60",
+  "name": "MOSTAFA",
+  "role": "Android & Flutter developer — Kotlin, Dart, TypeScript",
+  "location": "EGYPT",
+  "photo": "profile/assets/photo.jpg",
+  "about": [
+    {
+      "message": "Shipped video-scene-templates: offline GSAP scene library",
+      "date": "2026-12-08"
+    },
+    {
+      "message": "Built liquid-glass-player, a Flutter player with iOS liquid glass",
+      "date": "2026-12-08"
+    },
+    {
+      "message": "Published mh-agent source under Apache-2.0",
+      "date": "2026-12-02"
+    },
+    {
+      "message": "Shipped the integrated tape player with a glass finish",
+      "date": "2026-11-30"
+    }
+  ],
+  "stack": [
+    "Kotlin",
+    "Android",
+    "Jetpack Compose",
+    "Flutter",
+    "Dart",
+    "Gradle",
+    "TypeScript",
+    "JavaScript",
+    "HTML5",
+    "GSAP",
+    "Git",
+    "GitHub"
+  ],
+  "projects": [
+    {
+      "name": "WeP-IDE",
+      "url": "https://github.com/mostafahakem60/WeP-IDE",
+      "description": "Android IDE project, Kotlin, stable version.",
+      "language": "Kotlin",
+      "tags": [
+        "Android",
+        "Kotlin",
+        "IDE"
+      ]
+    },
+    {
+      "name": "liquid-glass-player",
+      "url": "https://github.com/mostafahakem60/liquid-glass-player",
+      "description": "Flutter media player with Apple iOS liquid glass design.",
+      "language": "Dart",
+      "tags": [
+        "Flutter",
+        "Dart",
+        "UI"
+      ]
+    },
+    {
+      "name": "video-scene-templates",
+      "url": "https://github.com/mostafahakem60/video-scene-templates",
+      "description": "Scene template collection, offline, GSAP with Cairo and Tajawal embedded.",
+      "language": "HTML",
+      "tags": [
+        "GSAP",
+        "HTML",
+        "RTL"
+      ]
+    },
+    {
+      "name": "mh-agent",
+      "url": "https://github.com/mostafahakem60/mh-agent",
+      "description": "MH Agent source, published under Apache-2.0.",
+      "language": "Java",
+      "tags": [
+        "Java",
+        "Agent",
+        "Apache-2.0"
+      ]
+    },
+    {
+      "name": "integrated-tape-player",
+      "url": "https://github.com/mostafahakem60/Integrated-tape-player-with-a-water-resistant-glass-finish-",
+      "description": "Android tape player with a water-resistant glass finish.",
+      "language": "Kotlin",
+      "tags": [
+        "Android",
+        "Kotlin",
+        "UI"
+      ]
+    }
+  ],
+  "links": {
+    "github": "https://github.com/mostafahakem60"
+  }
+}
